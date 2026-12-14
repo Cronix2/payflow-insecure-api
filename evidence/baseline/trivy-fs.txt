@@ -1,0 +1,131 @@
+
+Report Summary
+
+┌──────────────────┬──────┬─────────────────┐
+│      Target      │ Type │ Vulnerabilities │
+├──────────────────┼──────┼─────────────────┤
+│ requirements.txt │ pip  │       28        │
+└──────────────────┴──────┴─────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+requirements.txt (pip)
+======================
+Total: 28 (UNKNOWN: 0, LOW: 3, MEDIUM: 13, HIGH: 12, CRITICAL: 0)
+
+┌──────────────────┬────────────────┬──────────┬────────┬───────────────────┬────────────────┬──────────────────────────────────────────────────────────────┐
+│     Library      │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version  │                            Title                             │
+├──────────────────┼────────────────┼──────────┼────────┼───────────────────┼────────────────┼──────────────────────────────────────────────────────────────┤
+│ jinja2           │ CVE-2024-22195 │ MEDIUM   │ fixed  │ 3.1.2             │ 3.1.3          │ jinja2: HTML attribute injection when passing user input as  │
+│                  │                │          │        │                   │                │ keys to xmlattr...                                           │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-22195                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2024-34064 │          │        │                   │ 3.1.4          │ jinja2: accepts keys containing non-attribute characters     │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-34064                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2024-56201 │          │        │                   │ 3.1.5          │ jinja2: Jinja has a sandbox breakout through malicious       │
+│                  │                │          │        │                   │                │ filenames                                                    │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-56201                   │
+│                  ├────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2024-56326 │          │        │                   │                │ jinja2: Jinja has a sandbox breakout through indirect        │
+│                  │                │          │        │                   │                │ reference to format method...                                │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-56326                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2025-27516 │          │        │                   │ 3.1.6          │ jinja2: Jinja sandbox breakout through attr filter selecting │
+│                  │                │          │        │                   │                │ format method                                                │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2025-27516                   │
+├──────────────────┼────────────────┤          │        ├───────────────────┼────────────────┼──────────────────────────────────────────────────────────────┤
+│ pytest           │ CVE-2025-71176 │          │        │ 8.0.0             │ 9.0.3          │ pytest: pytest: Denial of Service or Privilege Escalation    │
+│                  │                │          │        │                   │                │ via insecure temporary directory...                          │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2025-71176                   │
+├──────────────────┼────────────────┼──────────┤        ├───────────────────┼────────────────┼──────────────────────────────────────────────────────────────┤
+│ python-multipart │ CVE-2024-24762 │ HIGH     │        │ 0.0.6             │ 0.0.7          │ `python-multipart` is a streaming multipart parser for       │
+│                  │                │          │        │                   │                │ Python. When us ...                                          │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-24762                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2024-53981 │          │        │                   │ 0.0.18         │ python-multipart: python-multipart has a DoS via deformation │
+│                  │                │          │        │                   │                │ `multipart/form-data` boundary                               │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-53981                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-24486 │          │        │                   │ 0.0.22         │ python-multipart: Python-Multipart: Arbitrary file write via │
+│                  │                │          │        │                   │                │ path traversal vulnerability                                 │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-24486                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-42561 │          │        │                   │ 0.0.27         │ python-multipart: python-multipart: Denial of Service via    │
+│                  │                │          │        │                   │                │ excessive multipart part headers                             │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-42561                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-53539 │          │        │                   │ 0.0.30         │ python-multipart: Python-Multipart: Denial of Service via    │
+│                  │                │          │        │                   │                │ crafted form-urlencoded bodies                               │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-53539                   │
+│                  ├────────────────┼──────────┤        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-40347 │ MEDIUM   │        │                   │ 0.0.26         │ python-multipart: Python-Multipart: Denial of Service via    │
+│                  │                │          │        │                   │                │ crafted multipart/form-data requests                         │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-40347                   │
+│                  ├────────────────┼──────────┤        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-53537 │ LOW      │        │                   │ 0.0.30         │ multipart: Python-Multipart: Information disclosure via      │
+│                  │                │          │        │                   │                │ header parsing discrepancy                                   │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-53537                   │
+│                  ├────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-53538 │          │        │                   │                │ python-multipart: Python-Multipart: Information disclosure   │
+│                  │                │          │        │                   │                │ due to parser differential in form data handling...          │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-53538                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-53540 │          │        │                   │ 0.0.31         │ python-multipart: Python-Multipart: Negative Content-Length  │
+│                  │                │          │        │                   │                │ in parse_form buffers the entire body in memory...           │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-53540                   │
+├──────────────────┼────────────────┼──────────┤        ├───────────────────┼────────────────┼──────────────────────────────────────────────────────────────┤
+│ requests         │ CVE-2024-35195 │ MEDIUM   │        │ 2.31.0            │ 2.32.0         │ requests: subsequent requests to the same host ignore cert   │
+│                  │                │          │        │                   │                │ verification                                                 │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-35195                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2024-47081 │          │        │                   │ 2.32.4         │ requests: Requests vulnerable to .netrc credentials leak via │
+│                  │                │          │        │                   │                │ malicious URLs                                               │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-47081                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-25645 │          │        │                   │ 2.33.0         │ requests: Requests: Security bypass due to predictable       │
+│                  │                │          │        │                   │                │ temporary file creation                                      │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-25645                   │
+├──────────────────┼────────────────┼──────────┤        ├───────────────────┼────────────────┼──────────────────────────────────────────────────────────────┤
+│ urllib3          │ CVE-2023-43804 │ HIGH     │        │ 1.26.16           │ 2.0.6, 1.26.17 │ python-urllib3: Cookie request header isn't stripped during  │
+│                  │                │          │        │                   │                │ cross-origin redirects                                       │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2023-43804                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2025-66418 │          │        │                   │ 2.6.0          │ urllib3: urllib3: Unbounded decompression chain leads to     │
+│                  │                │          │        │                   │                │ resource exhaustion                                          │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2025-66418                   │
+│                  ├────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2025-66471 │          │        │                   │                │ urllib3: urllib3 Streaming API improperly handles highly     │
+│                  │                │          │        │                   │                │ compressed data                                              │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2025-66471                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-21441 │          │        │                   │ 2.6.3          │ urllib3: urllib3 vulnerable to decompression-bomb safeguard  │
+│                  │                │          │        │                   │                │ bypass when following HTTP redirects (streaming...           │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-21441                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-44431 │          │        │                   │ 2.7.0          │ urllib3: urllib3: Information disclosure via cross-origin    │
+│                  │                │          │        │                   │                │ redirects forwarding sensitive headers                       │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-44431                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-97687 │          │        │                   │ 2.8.0          │ urllib3: urllib3: Traffic interception via HTTPS proxy TLS   │
+│                  │                │          │        │                   │                │ configuration override                                       │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-97687                   │
+│                  ├────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2026-97689 │          │        │                   │                │ urllib3: urllib3: Denial of Service via unbounded memory     │
+│                  │                │          │        │                   │                │ allocation in chunk parser...                                │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-97689                   │
+│                  ├────────────────┼──────────┤        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2023-45803 │ MEDIUM   │        │                   │ 2.0.7, 1.26.18 │ urllib3: Request body not stripped after redirect from 303   │
+│                  │                │          │        │                   │                │ status changes request...                                    │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2023-45803                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2024-37891 │          │        │                   │ 1.26.19, 2.2.2 │ urllib3: proxy-authorization request header is not stripped  │
+│                  │                │          │        │                   │                │ during cross-origin redirects                                │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2024-37891                   │
+│                  ├────────────────┤          │        │                   ├────────────────┼──────────────────────────────────────────────────────────────┤
+│                  │ CVE-2025-50181 │          │        │                   │ 2.5.0          │ urllib3: urllib3 redirects are not disabled when retries are │
+│                  │                │          │        │                   │                │ disabled on PoolManager...                                   │
+│                  │                │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2025-50181                   │
+└──────────────────┴────────────────┴──────────┴────────┴───────────────────┴────────────────┴──────────────────────────────────────────────────────────────┘

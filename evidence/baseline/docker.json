@@ -1,0 +1,11 @@
+{
+    "image":  "payflow-api:baseline",
+    "size_mb":  1718,
+    "config_user":  "(vide = root)",
+    "uid":  "0",
+    "tools":  "sh,bash,curl,wget,nc,vim,gcc,apt,pip",
+    "shell":  true,
+    "critical":  5,
+    "high":  497,
+    "fixable":  183
+}
