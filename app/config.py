@@ -4,6 +4,9 @@ APP_NAME = "PayFlow Merchant API (Intentionally Insecure Lab)"
 APP_VERSION = "1.0.0"
 DATABASE_PATH = os.getenv("PAYFLOW_DB_PATH", "/tmp/payflow.db")
 
-# FIXME: Pushed in an emergency — move these hardcoded fake secrets to environment variables!
-JWT_SIGNING_KEY = "pf_live_sec_9f8e7d6c5b4a3210fedcba9876543210abcdef"
-STRIPE_WEBHOOK_SECRET = "whsec_a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0"
+# C1 - Secret Management : aucun secret dans le code.
+# Les valeurs sont injectees a l'execution (variables d'environnement, Secret Kubernetes,
+# GitHub Actions secrets, Secret Manager...). Aucune valeur par defaut : un secret absent
+# vaut None et ne peut donc jamais "fuiter" depuis le depot.
+JWT_SIGNING_KEY = os.getenv("PAYFLOW_JWT_SIGNING_KEY")
+STRIPE_WEBHOOK_SECRET = os.getenv("PAYFLOW_STRIPE_WEBHOOK_SECRET")
