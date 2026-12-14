@@ -1,0 +1,17 @@
+# C1 - Configuration Gitleaks du depot PayFlow
+# On garde TOUTES les regles par defaut (useDefault = true) et on ajoute UNE seule exception,
+# la plus etroite possible : la cle Stripe factice de la fixture de tests.
+
+title = "PayFlow gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Cle Stripe FACTICE (sk_test_...MockKey000...) utilisee uniquement par test_mock_webhook_hmac_helper dans tests/test_api.py. Aucune valeur reelle, aucun acces. Revue AppSec : 2027-06-30."
+# AND : les DEUX conditions doivent etre vraies (bon fichier ET valeur exacte).
+# Une vraie cle sk_test_ ajoutee dans ce meme fichier serait donc toujours detectee.
+condition = "AND"
+paths = ['''(^|/)tests/test_api\.py$''']
+regexTarget = "secret"
+regexes = ['''^sk_test_51PayFlowUnitTestMockKey0{26}$''']
