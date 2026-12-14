@@ -1,0 +1,31 @@
+name: C1 - TruffleHog (secrets verifies)
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trufflehog:
+    name: TruffleHog - secrets actifs (verification en ligne)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout (historique COMPLET)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # tous les commits, pour scanner aussi les secrets enfouis
+
+      # Parametres imposes par le sujet : trufflesecurity/trufflehog@main,
+      # --only-verified (n'echoue que sur un secret CONFIRME actif aupres du fournisseur)
+      # et --fail (code de sortie 183 -> job rouge si un secret verifie est trouve).
+      # Ecart documente : @main n'est pas epingle par SHA (voir ETUDIANTS.md, fiche C1).
+      - name: TruffleHog OSS
+        uses: trufflesecurity/trufflehog@main
+        with:
+          extra_args: --only-verified --fail
