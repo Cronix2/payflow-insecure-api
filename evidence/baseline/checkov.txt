@@ -1,0 +1,552 @@
+
+
+       _               _
+   ___| |__   ___  ___| | _______   __
+  / __| '_ \ / _ \/ __| |/ / _ \ \ / /
+ | (__| | | |  __/ (__|   < (_) \ V /
+  \___|_| |_|\___|\___|_|\_\___/ \_/
+
+By Prisma Cloud | version: 3.4.14 
+Update available 3.4.14 -> 3.4.15
+Run pip3 install -U checkov to update 
+
+
+kubernetes scan results:
+
+Passed checks: 70, Failed checks: 19, Skipped checks: 0
+
+Check: CKV_K8S_141: "Ensure that the --read-only-port argument is set to 0"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-read-only-port-argument-is-set-to-0
+Check: CKV_K8S_80: "Ensure that the admission control plugin AlwaysPullImages is set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-alwayspullimages-is-set
+Check: CKV_K8S_104: "Ensure that encryption providers are appropriately configured"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-etcd-cafile-argument-is-set-as-appropriate
+Check: CKV_K8S_33: "Ensure the Kubernetes dashboard is not deployed"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-31
+Check: CKV_K8S_89: "Ensure that the --secure-port argument is not set to 0"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-secure-port-argument-is-not-set-to-0
+Check: CKV_K8S_72: "Ensure that the --kubelet-client-certificate and --kubelet-client-key arguments are set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate
+Check: CKV_K8S_18: "Containers should not share the host IPC namespace"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-17
+Check: CKV_K8S_86: "Ensure that the --insecure-bind-address argument is not set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-insecure-bind-address-argument-is-not-set
+Check: CKV_K8S_146: "Ensure that the --hostname-override argument is not set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-hostname-override-argument-is-not-set
+Check: CKV_K8S_97: "Ensure that the --service-account-key-file argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-service-account-key-file-argument-is-set-as-appropriate
+Check: CKV_K8S_19: "Containers should not share the host network namespace"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-18
+Check: CKV_K8S_82: "Ensure that the admission control plugin ServiceAccount is set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-serviceaccount-is-set
+Check: CKV_K8S_149: "Ensure that the --rotate-certificates argument is not set to false"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-rotate-certificates-argument-is-not-set-to-false
+Check: CKV_K8S_39: "Do not use the CAP_SYS_ADMIN linux capability"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-36
+Check: CKV_K8S_151: "Ensure that the Kubelet only makes use of Strong Cryptographic Ciphers"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-kubelet-only-makes-use-of-strong-cryptographic-ciphers
+Check: CKV_K8S_75: "Ensure that the --authorization-mode argument includes Node"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-authorization-mode-argument-includes-node
+Check: CKV_K8S_95: "Ensure that the --request-timeout argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-request-timeout-argument-is-set-as-appropriate
+Check: CKV_K8S_73: "Ensure that the --kubelet-certificate-authority argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-kubelet-certificate-authority-argument-is-set-as-appropriate
+Check: CKV_K8S_144: "Ensure that the --protect-kernel-defaults argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-protect-kernel-defaults-argument-is-set-to-true
+Check: CKV_K8S_107: "Ensure that the --profiling argument is set to false"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-profiling-argument-is-set-to-false
+Check: CKV_K8S_26: "Do not specify hostPort unless absolutely necessary"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-25
+Check: CKV_K8S_100: "Ensure that the --tls-cert-file and --tls-private-key-file arguments are set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate
+Check: CKV_K8S_79: "Ensure that the admission control plugin AlwaysAdmit is not set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-alwaysadmit-is-not-set
+Check: CKV_K8S_34: "Ensure that Tiller (Helm v2) is not deployed"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-32
+Check: CKV_K8S_159: "Limit the use of git-sync to prevent code injection"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+Check: CKV_K8S_30: "Apply security context to your containers"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-28
+Check: CKV_K8S_105: "Ensure that the API Server only makes use of Strong Cryptographic Ciphers"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-api-server-only-makes-use-of-strong-cryptographic-ciphers
+Check: CKV_K8S_115: "Ensure that the --bind-address argument is set to 127.0.0.1"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-bind-address-argument-is-set-to-127001-1
+Check: CKV_K8S_108: "Ensure that the --use-service-account-credentials argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-use-service-account-credentials-argument-is-set-to-true
+Check: CKV_K8S_119: "Ensure that the --peer-cert-file and --peer-key-file arguments are set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-peer-cert-file-and-peer-key-file-arguments-are-set-as-appropriate
+Check: CKV_K8S_99: "Ensure that the --etcd-certfile and --etcd-keyfile arguments are set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate
+Check: CKV_K8S_71: "Ensure that the --kubelet-https argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-kubelet-https-argument-is-set-to-true
+Check: CKV_K8S_117: "Ensure that the --client-cert-auth argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-client-cert-auth-argument-is-set-to-true
+Check: CKV_K8S_138: "Ensure that the --anonymous-auth argument is set to false"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-anonymous-auth-argument-is-set-to-false
+Check: CKV_K8S_94: "Ensure that the --audit-log-maxsize argument is set to 100 or as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate
+Check: CKV_K8S_92: "Ensure that the --audit-log-maxage argument is set to 30 or as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-audit-log-maxage-argument-is-set-to-30-or-as-appropriate
+Check: CKV_K8S_110: "Ensure that the --service-account-private-key-file argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-service-account-private-key-file-argument-is-set-as-appropriate
+Check: CKV_K8S_113: "Ensure that the --bind-address argument is set to 127.0.0.1"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-bind-address-argument-is-set-to-127001
+Check: CKV_K8S_106: "Ensure that the --terminated-pod-gc-threshold argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-terminated-pod-gc-threshold-argument-is-set-as-appropriate
+Check: CKV_K8S_145: "Ensure that the --make-iptables-util-chains argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-make-iptables-util-chains-argument-is-set-to-true
+Check: CKV_K8S_143: "Ensure that the --streaming-connection-idle-timeout argument is not set to 0"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-streaming-connection-idle-timeout-argument-is-not-set-to-0
+Check: CKV_K8S_83: "Ensure that the admission control plugin NamespaceLifecycle is set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-namespacelifecycle-is-set
+Check: CKV_K8S_77: "Ensure that the --authorization-mode argument includes RBAC"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-authorization-mode-argument-includes-rbac
+Check: CKV_K8S_139: "Ensure that the --authorization-mode argument is not set to AlwaysAllow"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-authorization-mode-argument-is-not-set-to-alwaysallow
+Check: CKV_K8S_15: "Image Pull Policy should be Always"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-14
+Check: CKV_K8S_21: "The default namespace should not be used"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-20
+Check: CKV_K8S_90: "Ensure that the --profiling argument is set to false"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-profiling-argument-is-set-to-false-2
+Check: CKV_K8S_96: "Ensure that the --service-account-lookup argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-service-account-lookup-argument-is-set-to-true
+Check: CKV_K8S_91: "Ensure that the --audit-log-path argument is set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-audit-log-path-argument-is-set
+Check: CKV_K8S_69: "Ensure that the --basic-auth-file argument is not set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-basic-auth-file-argument-is-not-set
+Check: CKV_K8S_68: "Ensure that the --anonymous-auth argument is set to false"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-anonymous-auth-argument-is-set-to-false-1
+Check: CKV_K8S_112: "Ensure that the RotateKubeletServerCertificate argument is set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-rotatekubeletservercertificate-argument-is-set-to-true-for-controller-manager
+Check: CKV_K8S_114: "Ensure that the --profiling argument is set to false"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-profiling-argument-is-set-to-false-1
+Check: CKV_K8S_35: "Prefer using secrets as files over secrets as environment variables"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-33
+Check: CKV_K8S_25: "Minimize the admission of containers with added capability"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-24
+Check: CKV_K8S_102: "Ensure that the --etcd-cafile argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-etcd-cafile-argument-is-set-as-appropriate-1
+Check: CKV_K8S_147: "Ensure that the --event-qps argument is set to 0 or a level which ensures appropriate event capture"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-event-qps-argument-is-set-to-0-or-a-level-which-ensures-appropriate-event-capture
+Check: CKV_K8S_17: "Containers should not share the host process ID namespace"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-16
+Check: CKV_K8S_81: "Ensure that the admission control plugin SecurityContextDeny is set if PodSecurityPolicy is not used"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-securitycontextdeny-is-set-if-podsecuritypolicy-is-not-used
+Check: CKV_K8S_111: "Ensure that the --root-ca-file argument is set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-root-ca-file-argument-is-set-as-appropriate
+Check: CKV_K8S_118: "Ensure that the --auto-tls argument is not set to true"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-auto-tls-argument-is-not-set-to-true
+Check: CKV_K8S_93: "Ensure that the --audit-log-maxbackup argument is set to 10 or as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate
+Check: CKV_K8S_148: "Ensure that the --tls-cert-file and --tls-private-key-file arguments are set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate-for-kubelet
+Check: CKV_K8S_70: "Ensure that the --token-auth-file argument is not set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-token-auth-file-parameter-is-not-set
+Check: CKV_K8S_88: "Ensure that the --insecure-port argument is set to 0"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-insecure-port-argument-is-set-to-0
+Check: CKV_K8S_84: "Ensure that the admission control plugin PodSecurityPolicy is set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-podsecuritypolicy-is-set
+Check: CKV_K8S_74: "Ensure that the --authorization-mode argument is not set to AlwaysAllow"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-authorization-mode-argument-is-not-set-to-alwaysallow-1
+Check: CKV_K8S_27: "Do not expose the docker daemon socket to containers"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-26
+Check: CKV_K8S_85: "Ensure that the admission control plugin NodeRestriction is set"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-admission-control-plugin-noderestriction-is-set
+Check: CKV_K8S_116: "Ensure that the --cert-file and --key-file arguments are set as appropriate"
+	PASSED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-that-the-cert-file-and-key-file-arguments-are-set-as-appropriate
+Check: CKV_K8S_29: "Apply security context to your pods and containers"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/ensure-securitycontext-is-applied-to-pods-and-containers
+Check: CKV_K8S_31: "Ensure that the seccomp profile is set to docker/default or runtime/default"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-29
+Check: CKV_K8S_9: "Readiness Probe Should be Configured"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-8
+Check: CKV_K8S_28: "Minimize the admission of containers with the NET_RAW capability"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-27
+Check: CKV_K8S_40: "Containers should run as a high UID to avoid host conflict"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-37
+Check: CKV_K8S_38: "Ensure that Service Account Tokens are only mounted where necessary"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-35
+Check: CKV_K8S_16: "Container should not be privileged"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-15
+Check: CKV_K8S_8: "Liveness Probe Should be Configured"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-7
+Check: CKV_K8S_14: "Image Tag should be fixed - not latest or blank"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-13
+Check: CKV_K8S_22: "Use read-only filesystem for containers where possible"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-21
+Check: CKV_K8S_11: "CPU limits should be set"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-10
+Check: CKV_K8S_12: "Memory requests should be set"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-11
+Check: CKV_K8S_20: "Containers should not run with allowPrivilegeEscalation"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-19
+Check: CKV_K8S_23: "Minimize the admission of root containers"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-22
+Check: CKV_K8S_37: "Minimize the admission of containers with capabilities assigned"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-34
+Check: CKV_K8S_10: "CPU requests should be set"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-9
+Check: CKV_K8S_43: "Image should use digest"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-39
+Check: CKV_K8S_13: "Memory limits should be set"
+	FAILED for resource: Deployment.production.payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/kubernetes-policies/kubernetes-policy-index/bc-k8s-12
+Check: CKV2_K8S_6: "Minimize the admission of pods which lack an associated NetworkPolicy"
+	FAILED for resource: Pod.production.payflow-insecure-api.app-payflow-insecure-api
+	File: /k8s-deployment.yaml:1-27
+terraform scan results:
+
+Passed checks: 24, Failed checks: 23, Skipped checks: 0
+
+Check: CKV_GCP_88: "Ensure Google compute firewall ingress does not allow unrestricted mysql access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/ensure-gcp-compute-firewall-ingress-does-not-allow-unrestricted-mysql-access
+Check: CKV_GCP_75: "Ensure Google compute firewall ingress does not allow unrestricted FTP access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/ensure-gcp-google-compute-firewall-ingress-does-not-allow-unrestricted-ftp-access
+Check: CKV_GCP_136: "Ensure Google compute firewall ingress does not allow unrestricted Telnet port 23 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_130: "Ensure Google compute firewall ingress does not allow unrestricted MongoDB port 27017 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_3: "Ensure Google compute firewall ingress does not allow unrestricted rdp access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/bc-gcp-networking-2
+Check: CKV_GCP_132: "Ensure Google compute firewall ingress does not allow unrestricted Oracle DB port 1521 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_135: "Ensure Google compute firewall ingress does not allow unrestricted SMTP port 25 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_106: "Ensure Google compute firewall ingress does not allow unrestricted http port 80 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/ensure-gcp-google-compute-firewall-ingress-does-not-allow-unrestricted-http-port-80-access
+Check: CKV_GCP_128: "Ensure Google compute firewall ingress does not allow unrestricted DNS port 53 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_77: "Ensure Google compute firewall ingress does not allow on ftp port"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/ensure-gcp-google-compute-firewall-ingress-does-not-allow-ftp-port-20-access
+Check: CKV_GCP_133: "Ensure Google compute firewall ingress does not allow unrestricted POP3 port 110 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_129: "Ensure Google compute firewall ingress does not allow unrestricted Microsoft-DS port 445 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_131: "Ensure Google compute firewall ingress does not allow unrestricted NetBIOS-SSN port 139 access"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_144: "Ensure GCP PostgreSQL 'log_min_error_statement' flag is set to 'error' or a higher severity"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+Check: CKV_GCP_56: "Ensure PostgreSQL database 'log_temp_files flag is set to '0'"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-7
+Check: CKV_GCP_57: "Ensure PostgreSQL database 'log_min_duration_statement' flag is set to '-1'"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-8
+Check: CKV_GCP_55: "Ensure PostgreSQL database 'log_min_messages' flag is set to a valid value"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-6
+Check: CKV2_GCP_7: "Ensure that a MySQL database instance does not allow anyone to connect with administrative privileges"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-iam-policies/ensure-that-a-mysql-database-instance-does-not-allow-anyone-to-connect-with-administrative-privileges
+Check: CKV2_GCP_12: "Ensure GCP compute firewall ingress does not allow unrestricted access to all ports"
+	PASSED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/ensure-gcp-google-compute-firewall-ingress-does-not-allow-unrestricted-access-to-all-ports
+Check: CKV2_GCP_15: "Ensure PostgreSQL database flag 'log_parser_stats' is set to 'off'"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-gcp-2-15
+Check: CKV2_GCP_17: "Ensure PostgreSQL database flag 'log_statement_stats' is set to 'off'"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-gcp-2-17
+Check: CKV2_GCP_16: "Ensure PostgreSQL database flag 'log_planner_stats' is set to 'off'"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-gcp-2-16
+Check: CKV2_GCP_14: "Ensure PostgreSQL database flag 'log_executor_stats' is set to 'off'"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-gcp-2-14
+Check: CKV2_GCP_20: "Ensure MySQL DB instance has point-in-time recovery backup configured"
+	PASSED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-storage-gcs-policies/bc-gcp-2-20
+Check: CKV_GCP_29: "Ensure that Cloud Storage buckets have uniform bucket-level access enabled"
+	FAILED for resource: google_storage_bucket.payflow_invoices
+	File: /main.tf:19-24
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-storage-gcs-policies/bc-gcp-gcs-2
+Check: CKV_GCP_62: "Bucket should log access"
+	FAILED for resource: google_storage_bucket.payflow_invoices
+	File: /main.tf:19-24
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-storage-gcs-policies/bc-gcp-logging-2
+Check: CKV_GCP_78: "Ensure Cloud storage has versioning enabled"
+	FAILED for resource: google_storage_bucket.payflow_invoices
+	File: /main.tf:19-24
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-general-policies/ensure-gcp-cloud-storage-has-versioning-enabled
+Check: CKV_GCP_114: "Ensure public access prevention is enforced on Cloud Storage bucket"
+	FAILED for resource: google_storage_bucket.payflow_invoices
+	File: /main.tf:19-24
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-general-policies/bc-google-cloud-114
+Check: CKV_GCP_28: "Ensure that Cloud Storage bucket is not anonymously or publicly accessible"
+	FAILED for resource: google_storage_bucket_iam_member.public_invoices
+	File: /main.tf:26-30
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-public-policies/bc-gcp-public-1
+Check: CKV_GCP_2: "Ensure Google compute firewall ingress does not allow unrestricted ssh access"
+	FAILED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/bc-gcp-networking-1
+Check: CKV_GCP_134: "Ensure Google compute firewall ingress does not allow unrestricted PostgreSQL port 5432 access"
+	FAILED for resource: google_compute_firewall.allow_ssh_and_db_world
+	File: /main.tf:33-43
+Check: CKV_GCP_145: "Ensure GCP PostgreSQL 'log_statement' flag is set to 'ddl' or 'mod'"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+Check: CKV_GCP_6: "Ensure all Cloud SQL database instance requires all incoming connections to use SSL"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-general-policies/bc-gcp-general-1
+Check: CKV_GCP_79: "Ensure SQL database is using latest Major version"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-general-policies/ensure-gcp-sql-database-uses-the-latest-major-version
+Check: CKV_GCP_60: "Ensure Cloud SQL database does not have public IP"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-11
+Check: CKV_GCP_51: "Ensure PostgreSQL database 'log_checkpoints' flag is set to 'on'"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-2
+Check: CKV_GCP_110: "Ensure pgAudit is enabled for your GCP PostgreSQL database"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-google-cloud-110
+Check: CKV_GCP_11: "Ensure that Cloud SQL database Instances are not open to the world"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-networking-policies/bc-gcp-networking-4
+Check: CKV_GCP_14: "Ensure all Cloud SQL database instance have backup configuration enabled"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/google-cloud-general-policies/bc-gcp-general-2
+Check: CKV_GCP_108: "Ensure hostnames are logged for GCP PostgreSQL databases"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-google-cloud-108
+Check: CKV_GCP_54: "Ensure PostgreSQL database 'log_lock_waits' flag is set to 'on'"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-5
+Check: CKV_GCP_111: "Ensure GCP PostgreSQL logs SQL statements"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-google-cloud-111
+Check: CKV_GCP_137: "Ensure GCP PostgreSQL 'log_error_verbosity' flag is set to 'default' or stricter"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+Check: CKV_GCP_109: "Ensure the GCP PostgreSQL database log levels are set to ERROR or lower"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-google-cloud-109
+Check: CKV_GCP_52: "Ensure PostgreSQL database 'log_connections' flag is set to 'on'"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-3
+Check: CKV_GCP_53: "Ensure PostgreSQL database 'log_disconnections' flag is set to 'on'"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/cloud-sql-policies/bc-gcp-sql-4
+Check: CKV2_GCP_13: "Ensure PostgreSQL database flag 'log_duration' is set to 'on'"
+	FAILED for resource: google_sql_database_instance.payflow_db
+	File: /main.tf:46-68
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/google-cloud-policies/logging-policies-1/bc-gcp-2-13
+
